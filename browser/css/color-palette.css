@@ -26,11 +26,11 @@
 
 	--color-canvas: #f0f0f0;
 
-	--color-primary: #0b87e7; /* border-color */
+	--color-primary: #009966; /* border-color */
 	--color-primary-text: #fff; /* text color when primary-lighter is background */
-	--color-primary-dark: #0063b1;
-	--color-primary-darker: #004b86;
-	--color-primary-lighter: #83beec; /* background-color */
+	--color-primary-dark: #007a55;
+	--color-primary-darker: #006045;
+	--color-primary-lighter: #00bc7d; /* background-color */
 
 	--color-border: #b6b6b6;
 	--color-border-dark: #cecece; /* select */
